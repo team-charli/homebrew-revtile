@@ -2,21 +2,21 @@
 class Revtile < Formula
   desc "Self-hosted RevenueCat alternative: only dinosaurs stand between you and your money"
   homepage "https://github.com/team-charli/revtile"
-  version "1.2.0"
+  version "1.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/team-charli/revtile/releases/download/v1.2.0/revtile-1.2.0-darwin-arm64.tar.gz"
-      sha256 "affbb3ce5430643fd891a9c90835ea00db7c8c5700db3497d84967a4894e58ab"
+      url "https://github.com/team-charli/revtile/releases/download/v1.2.2/revtile-1.2.2-darwin-arm64.tar.gz"
+      sha256 "58fcc1d721d933e5e3701028ff87505931fac609825bbaf747e67b61afa5eb5d"
 
       def install
         bin.install "revtile-darwin-arm64" => "revtile"
       end
     end
     on_intel do
-      url "https://github.com/team-charli/revtile/releases/download/v1.2.0/revtile-1.2.0-darwin-x64.tar.gz"
-      sha256 "42d4f53b620d8427f53307f9d2a8fb858c83c214ba526fc080b85da6d7326d1f"
+      url "https://github.com/team-charli/revtile/releases/download/v1.2.2/revtile-1.2.2-darwin-x64.tar.gz"
+      sha256 "95480245bdc230e671ef856dc2cbc6b2af170ff6f148dbb6dcd65f7a9eaa9189"
 
       def install
         bin.install "revtile-darwin-x64" => "revtile"
@@ -26,16 +26,16 @@ class Revtile < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/team-charli/revtile/releases/download/v1.2.0/revtile-1.2.0-linux-arm64.tar.gz"
-      sha256 "835caca22838876a666cde045c3cf2b40ca79cd6471921ca2420a4e65ea8b62f"
+      url "https://github.com/team-charli/revtile/releases/download/v1.2.2/revtile-1.2.2-linux-arm64.tar.gz"
+      sha256 "ab30d32843adcc8e2c62cc37bf83c80093d951e754438dde80187f8688a5a5ce"
 
       def install
         bin.install "revtile-linux-arm64" => "revtile"
       end
     end
     on_intel do
-      url "https://github.com/team-charli/revtile/releases/download/v1.2.0/revtile-1.2.0-linux-x64.tar.gz"
-      sha256 "8b9134f20fa726b999296b5a677d900145ea9ed56510b48c840dc54a4701ec6d"
+      url "https://github.com/team-charli/revtile/releases/download/v1.2.2/revtile-1.2.2-linux-x64.tar.gz"
+      sha256 "809a901b5deba018418c73cae8d25cdacb94824c8cab5e283cb991adfbe1bc4e"
 
       def install
         bin.install "revtile-linux-x64" => "revtile"
